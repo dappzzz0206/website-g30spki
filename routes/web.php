@@ -10,7 +10,7 @@ Route::redirect('/', '/G30SPKI');
 Route::get('/G30SPKI', [SejarahController::class, 'index'])->name('home');
 
 // Halaman Dashboard Admin
-Route::get('/admin', [SearahController::class, 'adminDashboard'])->name('admin.dashboard');
+Route::get('/admin', [SejarahController::class, 'adminDashboard'])->name('admin.dashboard');
 
 // Aksi CRUD Konten
 Route::post('/admin/timeline', [SejarahController::class, 'storeTimeline'])->name('timeline.store');
