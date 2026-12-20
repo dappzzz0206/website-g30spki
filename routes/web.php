@@ -3,6 +3,9 @@
 use App\Http\Controllers\SejarahController;
 use Illuminate\Support\Facades\Route;
 
+Route::redirect('/', '/G30SPKI');
+
+
 // Beranda utama menggunakan nama rute 'home'
 Route::get('/G30SPKI', [SejarahController::class, 'index'])->name('home');
 
